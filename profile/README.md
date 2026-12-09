@@ -17,6 +17,6 @@ O Comandata organiza a operação de restaurantes, lanchonetes e food service nu
 
 ## Contato
 
-Site: [comandata.com.br](https://comandata.com.br). Comandata é um produto da [MaisTech Tecnologia](https://maistechtecnologia.com.br); os repositórios do produto são privados.
+Site: [comandata.com.br](https://comandata.com.br). Os repositórios do produto são privados.
 
 <sub>Identidade: símbolo "comanda de bloco" na cor Manjericão <code>#2E5C27</code>, Archivo no logo e Rethink Sans no texto.</sub>
