@@ -19,4 +19,4 @@ O Comandata organiza a operação de restaurantes, lanchonetes e food service nu
 
 Site: [comandata.com.br](https://comandata.com.br). Os repositórios do produto são privados.
 
-<sub>Identidade: símbolo "comanda de bloco" na cor Manjericão <code>#2E5C27</code>, Archivo no logo e Rethink Sans no texto.</sub>
+<sub>Identidade: símbolo "comanda de bloco" nas cores Charcoal <code>#151921</code> e Âmbar <code>#F5A623</code>, Archivo no logo e Rethink Sans no texto.</sub>
